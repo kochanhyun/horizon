@@ -1,0 +1,35 @@
+[18:53:23] [Server thread/INFO]: Horizon 0.1.0
+[18:53:23] [Server thread/INFO]: Open file limit raised from Some(1024) to Some(524288)
+[18:53:23] [Server thread/WARN]: Horizon: ignoring minecraft:ambient_entity_effect: no such vanilla particle in this version
+[18:53:28] [Server thread/INFO]: load core tables: 4.45s
+[18:53:28] [Server thread/INFO]: load pack tables: 4.88s
+[18:53:29] [load-items/INFO]: load items: 5.53s
+[18:53:29] [Server thread/INFO]: Horizon: resources loaded in 5.8s; 37840 block states, 1686 items, 68 biomes; 11 worker threads
+[18:53:29] [Worker-Main-1/ERROR]: No key layers in MapLike[{}]
+[18:53:29] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[18:53:29] [Server thread/INFO]: Loading properties
+[18:53:29] [Server thread/INFO]: Default game type: CREATIVE
+[18:53:29] [Server thread/INFO]: Generating keypair
+[18:53:29] [Server thread/INFO]: Starting Minecraft server on *:25571
+[18:53:29] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:53:29] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:53:29] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:53:29] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:53:29] [Server thread/INFO]: Preparing level "world"
+[18:53:30] [Server data preload/INFO]: Horizon: network recipes key: mods=a9f4fe features=475cc1 packs=bd00ce resources=6fe3eb defaults=5cceec recipes=0b70be
+[18:53:30] [Server data preload/INFO]: Horizon: the network recipes are built (0 pack files, inert packs: true)
+[18:53:31] [Server thread/INFO]: Horizon: worldgen data loaded in 2.060285915s
+[18:53:32] [Server thread/INFO]: Horizon: live features ready in 2.318141247s
+[18:53:32] [Server thread/INFO]: Horizon: starting the tick's helper threads
+[18:53:33] [Server thread/INFO]: Selecting global world spawn...
+[18:53:33] [Server thread/INFO]: [lan] listening on IPv6 and IPv4, port 25571
+[18:53:33] [Server thread/WARN]: Chat, message commands, signs, books and anvil names are not filtered: Horizon's own filter moved to the chat_guard server mod from horizon-mods; install it to filter them (docs/mutes.md#filtering-chat). Horizon's word list ([chat_filter]) still answers mods that ask text_allowed, and nothing else; `enabled = false` under [chat_filter] in server.toml silences this and turns that list off too.
+[18:53:33] [Server thread/INFO]: Done (9.776s)! For help, type "help"
+[18:53:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:53:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[18:53:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[18:53:41] [Server thread/INFO]: Proof[/127.0.0.1:35380] logged in with entity id 1 at (3.5, -60.0, -0.5)
+[18:53:41] [Server thread/INFO]: System chat: Proof joined the game
+[18:53:44] [Server thread/INFO]: System chat: Made Proof a server operator
+[18:53:44] [Server thread/INFO]: Proof lost connection: Disconnected
+[18:53:44] [Server thread/INFO]: System chat: Proof left the game
